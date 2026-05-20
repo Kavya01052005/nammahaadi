@@ -3300,6 +3300,7 @@ id browser_actions_menu_items
 id browser_actions_menu_view
 id btn_cancel_trace
 id btn_guest_mode
+id btn_mock_point
 id btn_stop_trace
 id btn_submit
 id btn_trace

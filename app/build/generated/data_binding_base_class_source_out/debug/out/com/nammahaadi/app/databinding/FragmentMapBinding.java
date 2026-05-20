@@ -26,6 +26,9 @@ public final class FragmentMapBinding implements ViewBinding {
   public final MaterialButton btnCancelTrace;
 
   @NonNull
+  public final MaterialButton btnMockPoint;
+
+  @NonNull
   public final MaterialButton btnStopTrace;
 
   @NonNull
@@ -41,11 +44,13 @@ public final class FragmentMapBinding implements ViewBinding {
   public final TextView tvTracingHint;
 
   private FragmentMapBinding(@NonNull ConstraintLayout rootView,
-      @NonNull MaterialButton btnCancelTrace, @NonNull MaterialButton btnStopTrace,
-      @NonNull MaterialButton btnTrace, @NonNull LinearLayout legend,
-      @NonNull ProgressBar progressBar, @NonNull TextView tvTracingHint) {
+      @NonNull MaterialButton btnCancelTrace, @NonNull MaterialButton btnMockPoint,
+      @NonNull MaterialButton btnStopTrace, @NonNull MaterialButton btnTrace,
+      @NonNull LinearLayout legend, @NonNull ProgressBar progressBar,
+      @NonNull TextView tvTracingHint) {
     this.rootView = rootView;
     this.btnCancelTrace = btnCancelTrace;
+    this.btnMockPoint = btnMockPoint;
     this.btnStopTrace = btnStopTrace;
     this.btnTrace = btnTrace;
     this.legend = legend;
@@ -86,6 +91,12 @@ public final class FragmentMapBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.btn_mock_point;
+      MaterialButton btnMockPoint = ViewBindings.findChildViewById(rootView, id);
+      if (btnMockPoint == null) {
+        break missingId;
+      }
+
       id = R.id.btn_stop_trace;
       MaterialButton btnStopTrace = ViewBindings.findChildViewById(rootView, id);
       if (btnStopTrace == null) {
@@ -116,8 +127,8 @@ public final class FragmentMapBinding implements ViewBinding {
         break missingId;
       }
 
-      return new FragmentMapBinding((ConstraintLayout) rootView, btnCancelTrace, btnStopTrace,
-          btnTrace, legend, progressBar, tvTracingHint);
+      return new FragmentMapBinding((ConstraintLayout) rootView, btnCancelTrace, btnMockPoint,
+          btnStopTrace, btnTrace, legend, progressBar, tvTracingHint);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

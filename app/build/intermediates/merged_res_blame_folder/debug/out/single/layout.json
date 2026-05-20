@@ -1,26 +1,30 @@
 [
     {
-        "merged": "com.nammahaadi.app-mergeDebugResources-55:/layout/activity_login.xml",
-        "source": "com.nammahaadi.app-main-58:/layout/activity_login.xml"
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-mergeDebugResources-55:/layout/activity_main.xml",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/activity_main.xml"
     },
     {
-        "merged": "com.nammahaadi.app-mergeDebugResources-55:/layout/activity_main.xml",
-        "source": "com.nammahaadi.app-main-58:/layout/activity_main.xml"
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-mergeDebugResources-55:/layout/fragment_leaderboard.xml",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/fragment_leaderboard.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-mergeDebugResources-55:/layout/activity_login.xml",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-mergeDebugResources-55:/layout/fragment_map.xml",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-mergeDebugResources-55:/layout/item_leaderboard.xml",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/item_leaderboard.xml"
     },
     {
         "merged": "com.nammahaadi.app-mergeDebugResources-55:/layout/fragment_map.xml",
         "source": "com.nammahaadi.app-main-58:/layout/fragment_map.xml"
     },
     {
-        "merged": "com.nammahaadi.app-mergeDebugResources-55:/layout/fragment_leaderboard.xml",
-        "source": "com.nammahaadi.app-main-58:/layout/fragment_leaderboard.xml"
-    },
-    {
-        "merged": "com.nammahaadi.app-mergeDebugResources-55:/layout/item_leaderboard.xml",
-        "source": "com.nammahaadi.app-main-58:/layout/item_leaderboard.xml"
-    },
-    {
-        "merged": "com.nammahaadi.app-mergeDebugResources-55:/layout/activity_splash.xml",
-        "source": "com.nammahaadi.app-main-58:/layout/activity_splash.xml"
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-mergeDebugResources-55:/layout/activity_splash.xml",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/activity_splash.xml"
     }
 ]

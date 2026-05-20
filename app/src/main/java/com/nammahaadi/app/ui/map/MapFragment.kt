@@ -73,8 +73,25 @@ class MapFragment : Fragment(), OnMapReadyCallback {
         val mapFragment = childFragmentManager.findFragmentById(R.id.map) as SupportMapFragment
         mapFragment.getMapAsync(this)
 
+        checkMapsApiKey()
         setupButtons()
         observeViewModel()
+    }
+
+    private fun checkMapsApiKey() {
+        val ai = requireContext().packageManager.getApplicationInfo(requireContext().packageName, PackageManager.GET_META_DATA)
+        val bundle = ai.metaData
+        val apiKey = bundle.getString("com.google.android.geo.API_KEY")
+        if (apiKey == null || apiKey == "YOUR_GOOGLE_MAPS_API_KEY_HERE" || apiKey.isEmpty()) {
+            AlertDialog.Builder(requireContext())
+                .setTitle("⚠️ Maps API Key Missing")
+                .setMessage("The map is blank because you haven't added your Google Maps API Key yet.\n\n" +
+                        "1. Get a key from Google Cloud Console\n" +
+                        "2. Replace 'YOUR_GOOGLE_MAPS_API_KEY_HERE' in app/build.gradle\n" +
+                        "3. Sync and Rebuild.")
+                .setPositiveButton("OK", null)
+                .show()
+        }
     }
 
     private fun setupButtons() {
@@ -92,6 +109,24 @@ class MapFragment : Fragment(), OnMapReadyCallback {
 
         binding.btnCancelTrace.setOnClickListener {
             viewModel.cancelTracing()
+        }
+
+        binding.btnMockPoint.setOnClickListener {
+            val lastPoint = viewModel.tracingPoints.value?.lastOrNull()
+            val newPoint = if (lastPoint != null) {
+                LatLng(lastPoint.latitude + 0.001, lastPoint.longitude + 0.001)
+            } else {
+                defaultLocation
+            }
+            viewModel.addTracingPoint(newPoint)
+            if (::googleMap.isInitialized) {
+                googleMap.addMarker(
+                    MarkerOptions()
+                        .position(newPoint)
+                        .icon(BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_CYAN))
+                        .title("Mock Point")
+                )
+            }
         }
     }
 
@@ -120,6 +155,7 @@ class MapFragment : Fragment(), OnMapReadyCallback {
             binding.btnTrace.visibility = if (isTracing) View.GONE else View.VISIBLE
             binding.btnStopTrace.visibility = if (isTracing) View.VISIBLE else View.GONE
             binding.btnCancelTrace.visibility = if (isTracing) View.VISIBLE else View.GONE
+            binding.btnMockPoint.visibility = if (isTracing) View.VISIBLE else View.GONE
             binding.tvTracingHint.visibility = if (isTracing) View.VISIBLE else View.GONE
         }
 

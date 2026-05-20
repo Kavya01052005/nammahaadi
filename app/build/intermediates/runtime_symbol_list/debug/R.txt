@@ -3299,6 +3299,7 @@ int id browser_actions_menu_items 0x7f08006a
 int id browser_actions_menu_view 0x7f08006b
 int id btn_cancel_trace 0x7f08006c
 int id btn_guest_mode 0x7f08006d
+int id btn_mock_point 0x7f080225
 int id btn_stop_trace 0x7f08006e
 int id btn_submit 0x7f08006f
 int id btn_trace 0x7f080070
