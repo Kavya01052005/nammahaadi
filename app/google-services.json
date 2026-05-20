@@ -1,0 +1,33 @@
+{
+  "_INSTRUCTIONS": [
+    "⚠️  THIS IS A PLACEHOLDER FILE — DO NOT USE AS-IS",
+    "Steps to get a real google-services.json:",
+    "1. Go to https://console.firebase.google.com",
+    "2. Create a new project (or open existing)",
+    "3. Add Android app with package: com.nammahaadi.app",
+    "4. Download the real google-services.json and replace this file",
+    "5. Enable Firebase Auth (Email/Password + Anonymous)",
+    "6. Enable Cloud Firestore in test mode",
+    "7. Get a Google Maps SDK API key from https://console.cloud.google.com",
+    "8. In app/build.gradle replace YOUR_GOOGLE_MAPS_API_KEY_HERE with your key"
+  ],
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "namma-haadi-REPLACE-ME",
+    "storage_bucket": "namma-haadi-REPLACE-ME.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
+        "android_client_info": {
+          "package_name": "com.nammahaadi.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [{"current_key": "REPLACE_WITH_REAL_KEY"}],
+      "services": {"appinvite_service": {"other_platform_oauth_client": []}}
+    }
+  ],
+  "configuration_version": "1"
+}

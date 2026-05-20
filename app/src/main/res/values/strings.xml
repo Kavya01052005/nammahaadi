@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma-Haadi</string>
+    <string name="map">Map</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="trace_path">Trace New Path</string>
+    <string name="save_path">Save Path</string>
+    <string name="cancel">Cancel</string>
+    <string name="status_dry">DRY</string>
+    <string name="status_muddy">MUDDY</string>
+    <string name="status_flooded">FLOODED</string>
+</resources>

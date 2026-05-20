@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/layout_fragment_map.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/fragment_map.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/layout_activity_splash.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/layout_activity_login.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/layout_activity_main.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/drawable_ic_map.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "com.nammahaadi.app-merged_res-56:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nammahaadi.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/layout_item_leaderboard.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/item_leaderboard.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/navigation_nav_graph.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/layout_fragment_leaderboard.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/layout/fragment_leaderboard.xml"
+    },
+    {
+        "merged": "com.nammahaadi.app-merged_res-56:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nammahaadi.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/menu_main_menu.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/menu/main_menu.xml"
+    },
+    {
+        "merged": "com.nammahaadi.app-merged_res-56:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nammahaadi.app-main-58:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/drawable_ic_leaderboard.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/drawable/ic_leaderboard.xml"
+    },
+    {
+        "merged": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-merged_res-56:/menu_bottom_nav_menu.xml.flat",
+        "source": "/Users/prashanthdm/.gradle/daemon/8.5/com.nammahaadi.app-main-58:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.nammahaadi.app-merged_res-56:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.nammahaadi.app-main-58:/drawable/ic_launcher_background.xml"
+    }
+]
